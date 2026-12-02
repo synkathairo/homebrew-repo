@@ -1,14 +1,14 @@
 cask "okular-nightly" do
   arch arm: "arm64", intel: "x86_64"
 
-  sha256 arm:   "b422a89c0cd97346b94a23a56aece6ef6fc33582f335f0d5eef3358263256694",
-         intel: "e388016ea50a029c7dec2d7ee7c3e27c87abbb488d920f512ed5f901b0c988c0"
+  sha256 arm:   "c2a5a9c222d5c31e4dc3fd0f901de53f2e118b1ff9b743d8af3c2ea971ed5d0e",
+         intel: "6d7eeb7f9e894b62719d0af18ec819d5dd3a85d3723e268230b5ec40a9ea8225"
 
   on_arm do
-    version "8335"
+    version "8345"
   end
   on_intel do
-    version "8335"
+    version "8345"
   end
 
   url "https://cdn.kde.org/ci-builds/graphics/okular/master/macos-#{arch}/okular-master-#{version}-macos-clang-#{arch}.dmg"
