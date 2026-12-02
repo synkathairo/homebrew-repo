@@ -1,6 +1,6 @@
 cask "ruffle-desktop@nightly" do
-  version "2026_11_30"
-  sha256 "f4841b8fd933aede922d50cb1a8408666d2c416012230656260128a18c75b01f"
+  version "2026_12_02"
+  sha256 "9e0ed156434e5cfb35ebb40ea497def20d88dd05f1929f09a0d9fe84841d7299"
 
   url "https://github.com/ruffle-rs/ruffle/releases/download/nightly-#{version.tr("_", "-")}/ruffle-nightly-#{version}-macos-universal.tar.gz"
   name "Ruffle desktop nightly"
