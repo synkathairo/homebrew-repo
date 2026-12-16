@@ -1,6 +1,6 @@
 cask "horizon-launcher" do
-  version "0.2.109"
-  sha256 "7edd6074ff832ee13a75e0656727679a3e157738c5b85e45f99daaf0d88490d3"
+  version "0.2.110"
+  sha256 "7c99039b5cdb15e226b7547f4d07033570c4c7b2567110b24d56e13a5fb822ba"
 
   url "https://github.com/horizon-rust/horizon/releases/download/launcher@#{version}/horizon-launcher-macos-arm64.dmg"
   name "Horizon launcher"
