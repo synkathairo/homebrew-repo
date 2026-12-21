@@ -3,11 +3,11 @@ cask "darktable" do
   os macos: "dmg", linux: "AppImage"
   url_name = on_system_conditional macos: "darktable", linux: "Darktable"
 
-  version "5.6.2"
-  sha256 arm:          "6ff88e58a2a59cb07b0a1502fea7205e68cd783380a33a3ce7bda68ec29def0c",
+  version "5.8.0"
+  sha256 arm:          "2f00950dfbd24a56048d642c4b1fa1c7a97c0209d28d9483f2a4c40332dd1cf6",
          intel:        "ab09e11d548a7028f7bacc2bc4549a272c4e8d385be0e38ecc9e7943914abe61",
-         arm64_linux:  "5b8015f8534453cb3bbd6e5a03e362cb7d9d9573f20d3928aadad354df18ad10",
-         x86_64_linux: "4b0d1c737a2a18c7d8afb81aa3daaf25930bbe541dda98e6354dabd5c2e4dc36"
+         arm64_linux:  "ae0b62258c2d8f7046d0078ed5d6bf70d20a0872ef274f5397b43effa293164f",
+         x86_64_linux: "62dd003880061ca3840ec5087bfbf0a3873afffde55fedbd992a3a91d9607346"
 
   on_macos do
     depends_on arch: :arm64
