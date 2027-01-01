@@ -1,6 +1,6 @@
 cask "deadbeef" do
-  version "1.10.4"
-  sha256 "ebc89823695322850b26575bb469b235f8d98aab12e54952c096b5f792f03531"
+  version "1.11.0"
+  sha256 "399c6dfd30c9c33724d835171976f14d305667bb56fdb7eb00f521013bd5eac7"
 
   url "https://downloads.sourceforge.net/deadbeef/Builds/#{version}/macOS/deadbeef-#{version}-macos-universal.zip"
   name "DeaDBeeF"
@@ -14,7 +14,7 @@ cask "deadbeef" do
   end
 
   conflicts_with cask: "deadbeef@nightly"
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "DeaDBeeF.app"
 
